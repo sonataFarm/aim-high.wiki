@@ -43,7 +43,7 @@ GET /users/1
 }
 ```
 
-### ```POST /users/current```
+### ```POST /users```
 Create new user
 ```js
 POST /users(
