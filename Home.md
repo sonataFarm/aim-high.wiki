@@ -1,0 +1,1 @@
+Aim High is an app for envisioning and creating the life you want. Create big-picture goals that define who you want to be in life at high resolution. Then create smaller, actionable goals that bring you closer to your big-picture goals. Track and monitor your progress in real-time. All from one application.
