@@ -15,7 +15,7 @@
 | password_digest | string  | not null                |
 | session_token   | string  | not null, index         |
 
-## super_goals
+## visions
 
 | column name | type    | constraints |
 | ----------- | ------- | ----------- |
