@@ -31,6 +31,7 @@
 | column name   | type    | constraints |
 | ------------- | ------- | ----------- |
 | id            | integer | primary key |
+| nickname      | string  | not null
 | user_id       | integer | not null    |
 | vision_id     | integer | not null    |
 | description   | string  | not null    |
