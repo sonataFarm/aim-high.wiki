@@ -1,7 +1,7 @@
 ## Tables
 
 -   users
--   super_goals
+-   visions
 -   goals
 -   obstacles
 -   review_entries
@@ -32,7 +32,7 @@
 | ------------- | ------- | ----------- |
 | id            | integer | primary key |
 | user_id       | integer | not null    |
-| super_goal_id | integer | not null    |
+| vision_id     | integer | not null    |
 | description   | string  | not null    |
 | motivation    | string  | not null    |
 | impact        | string  | not null    |
